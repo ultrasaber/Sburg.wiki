@@ -11,18 +11,12 @@ Welcome to the Sburb wiki!
 
 # Running Sburg locally
 
-First, build Sburg and copy `Sburb.min.js` to your project folder (`altgenbound` is used as an example):
+First, build Sburg and copy `Sburb.min.js` to your project folder (`altgenbound` is used as an example). Then run `npm run start` to start a local web server.
 ```
 $ cd Sburg
-$ ./build.sh
+$ npm run build
 $ mv Sburb.min.js ./projects/altgenbound
-```
-
-Sburg is a web application, you'll need a web server to properly load all of its assets locally. The easiest way to do this is through Python, though if you have Apache or XAMPP or something laying around you can use that as well.
-```
-$ cd Sburg/projects/altgenbound
-$ python -m SimpleHTTPServer 8000
-# Point your browser to http://localhost:8000/ to play
+# npm run start
 ```
 
 # Project layout
